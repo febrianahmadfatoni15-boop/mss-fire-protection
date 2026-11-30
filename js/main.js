@@ -90,6 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const name = String(data.get("name") || "").trim();
       const company = String(data.get("company") || "").trim();
       const service = String(data.get("service") || "").trim();
+      const quantity = String(data.get("quantity") || "").trim();
       const message = String(data.get("message") || "").trim();
       if (!whatsappUrl) {
         alert("Nomor WhatsApp perusahaan belum tersedia. Silakan gunakan kontak email yang tercantum.");
@@ -101,6 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
         `Nama: ${name}`,
         company ? `Perusahaan: ${company}` : "",
         `Kebutuhan: ${service}`,
+        quantity ? `Jumlah unit: ${quantity}` : "",
         `Detail: ${message}`
       ].filter(Boolean).join("\n");
 
